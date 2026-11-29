@@ -1,0 +1,1045 @@
+{
+ "_comment": "Test question set. Replace/extend with the verified current base. 'answer' = 0-based index of the correct option; 'image' = optional file name in images/; 'explanation' {ru,uz} optional; 'shuffle': false keeps option order fixed.",
+ "questions": [
+  {
+   "id": 1,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Что означает красный сигнал светофора?",
+    "uz": "Svetoforning qizil signali nimani anglatadi?"
+   },
+   "options": {
+    "ru": [
+     "Движение запрещено.",
+     "Движение разрешено, если нет пешеходов",
+     "Разрешено движение только прямо"
+    ],
+    "uz": [
+     "Harakatlanish taqiqlanadi.",
+     "Piyodalar bo'lmasa, harakatlanishga ruxsat etiladi",
+     "Faqat to'g'ri yurishga ruxsat etiladi"
+    ]
+   },
+   "answer": 0,
+   "explanation": {
+    "ru": "Красный сигнал запрещает движение. Остановиться нужно перед стоп-линией.",
+    "uz": "Qizil signal harakatlanishni taqiqlaydi. To'xtash chizig'i oldida to'xtash kerak."
+   }
+  },
+  {
+   "id": 2,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Что означает жёлтый (немигающий) сигнал светофора?",
+    "uz": "Svetoforning sariq (yonib-o'chmaydigan) signali nimani anglatadi?"
+   },
+   "options": {
+    "ru": [
+     "Разрешает движение с повышенной скоростью",
+     "Запрещает движение и предупреждает о смене сигнала.",
+     "Разрешает движение только налево"
+    ],
+    "uz": [
+     "Tezlikni oshirib harakatlanishga ruxsat beradi",
+     "Harakatlanishni taqiqlaydi va signal o'zgarishi haqida ogohlantiradi.",
+     "Faqat chapga burilishga ruxsat beradi"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Жёлтый сигнал запрещает движение и предупреждает о скорой смене сигнала. Исключение — случай, когда остановиться без экстренного торможения невозможно.",
+    "uz": "Sariq signal harakatlanishni taqiqlaydi va signal tez orada almashishini bildiradi. Favqulodda tormozlamasdan to'xtab bo'lmaydigan hol bundan mustasno."
+   }
+  },
+  {
+   "id": 3,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Что означает мигающий жёлтый сигнал светофора?",
+    "uz": "Svetoforning yonib-o'chuvchi sariq signali nimani anglatadi?"
+   },
+   "options": {
+    "ru": [
+     "Движение запрещено",
+     "Светофор не регулирует перекрёсток; нужно руководствоваться знаками и правилами.",
+     "Скоро включится красный сигнал"
+    ],
+    "uz": [
+     "Harakatlanish taqiqlanadi",
+     "Svetofor kesishmani tartibga solmaydi; belgilar va qoidalarga amal qilish kerak.",
+     "Tez orada qizil signal yonadi"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "При мигающем жёлтом сигнале светофор не регулирует движение. Проезжайте с осторожностью, соблюдая правила проезда перекрёстков и требования знаков.",
+    "uz": "Yonib-o'chuvchi sariq signalda svetofor harakatni tartibga solmaydi. Kesishmalardan o'tish qoidalari va belgilar talablariga rioya qilib, ehtiyotkorlik bilan harakatlaning."
+   }
+  },
+  {
+   "id": 4,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Что означает зелёный сигнал светофора?",
+    "uz": "Svetoforning yashil signali nimani anglatadi?"
+   },
+   "options": {
+    "ru": [
+     "Разрешает движение; при повороте нужно уступить пешеходам, переходящим дорогу.",
+     "Разрешает движение, пешеходы обязаны уступить",
+     "Разрешает движение только прямо"
+    ],
+    "uz": [
+     "Harakatlanishga ruxsat beradi; burilishda yo'lni kesib o'tayotgan piyodalarga yo'l berish kerak.",
+     "Harakatlanishga ruxsat beradi, piyodalar yo'l berishi shart",
+     "Faqat to'g'ri yurishga ruxsat beradi"
+    ]
+   },
+   "answer": 0,
+   "explanation": {
+    "ru": "Зелёный сигнал разрешает движение, но при повороте нужно уступить пешеходам, переходящим проезжую часть, на которую вы поворачиваете.",
+    "uz": "Yashil signal harakatlanishga ruxsat beradi, lekin burilganda siz burilayotgan yo'lni kesib o'tayotgan piyodalarga yo'l berish kerak."
+   }
+  },
+  {
+   "id": 5,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Обязаны ли водитель и пассажиры пристёгиваться ремнями безопасности во время движения?",
+    "uz": "Harakatlanayotganda haydovchi va yo'lovchilar xavfsizlik kamarini taqishlari shartmi?"
+   },
+   "options": {
+    "ru": [
+     "Обязан только водитель",
+     "Обязаны, если автомобиль оборудован ремнями.",
+     "Только при движении за городом"
+    ],
+    "uz": [
+     "Faqat haydovchi taqishi shart",
+     "Shart, agar avtomobil kamar bilan jihozlangan bo'lsa.",
+     "Faqat shahar tashqarisida harakatlanganda"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Ремень безопасности значительно снижает тяжесть последствий ДТП. Пристёгиваться должны водитель и пассажиры, если автомобиль оборудован ремнями.",
+    "uz": "Xavfsizlik kamari YTH oqibatlarini sezilarli darajada yengillashtiradi. Avtomobil kamar bilan jihozlangan bo'lsa, haydovchi ham, yo'lovchilar ham taqishi kerak."
+   }
+  },
+  {
+   "id": 6,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Разрешается ли водителю управлять транспортным средством в состоянии алкогольного опьянения?",
+    "uz": "Haydovchiga mast holatda transport vositasini boshqarishga ruxsat etiladimi?"
+   },
+   "options": {
+    "ru": [
+     "Разрешается при небольшой дозе",
+     "Запрещается.",
+     "Разрешается, если ехать недалеко"
+    ],
+    "uz": [
+     "Oz miqdorda ruxsat etiladi",
+     "Taqiqlanadi.",
+     "Yaqin masofaga ruxsat etiladi"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Управление транспортным средством в состоянии опьянения запрещено: реакция замедляется, а оценка обстановки ухудшается.",
+    "uz": "Mast holatda transport vositasini boshqarish taqiqlanadi: reaksiya sekinlashadi, vaziyatni baholash yomonlashadi."
+   }
+  },
+  {
+   "id": 7,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "По какой стороне дороги осуществляется движение транспортных средств в Узбекистане?",
+    "uz": "O'zbekistonda transport vositalari yo'lning qaysi tomonida harakatlanadi?"
+   },
+   "options": {
+    "ru": [
+     "По левой",
+     "По правой.",
+     "По любой, где свободнее"
+    ],
+    "uz": [
+     "Chap tomonida",
+     "O'ng tomonida.",
+     "Qaysi tomon bo'sh bo'lsa, o'sha tomonda"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "В Узбекистане действует правостороннее движение: транспортные средства движутся по правой стороне проезжей части.",
+    "uz": "O'zbekistonda o'ng tomonlama harakat amal qiladi: transport vositalari yo'lning o'ng tomonida harakatlanadi."
+   }
+  },
+  {
+   "id": 8,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Что требует знак в форме красного восьмиугольника с надписью «STOP»?",
+    "uz": "Qizil sakkizburchak shaklidagi «STOP» belgisi nimani talab qiladi?"
+   },
+   "options": {
+    "ru": [
+     "Снизить скорость и проехать без остановки",
+     "Остановиться перед стоп-линией и уступить дорогу.",
+     "Остановиться только при наличии других транспортных средств"
+    ],
+    "uz": [
+     "Tezlikni pasaytirib, to'xtamasdan o'tish",
+     "To'xtash chizig'i oldida to'xtab, yo'l berish.",
+     "Faqat boshqa transport bo'lsa to'xtash"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Знак «Движение без остановки запрещено» требует полной остановки перед стоп-линией (или перед пересекаемой проезжей частью) и уступить дорогу транспорту на пересекаемой дороге.",
+    "uz": "«To'xtamasdan harakatlanish taqiqlanadi» belgisi to'xtash chizig'i oldida (yoki kesishayotgan yo'l qatnov qismi oldida) to'liq to'xtab, kesishayotgan yo'ldagi transportga yo'l berishni talab qiladi."
+   }
+  },
+  {
+   "id": 9,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Что означает знак в виде треугольника вершиной вниз с красной каймой?",
+    "uz": "Uchi pastga qaragan, qizil hoshiyali uchburchak shaklidagi belgi nimani anglatadi?"
+   },
+   "options": {
+    "ru": [
+     "Главная дорога",
+     "Уступите дорогу.",
+     "Въезд запрещён"
+    ],
+    "uz": [
+     "Asosiy yo'l",
+     "Yo'l bering.",
+     "Kirish taqiqlanadi"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Знак «Уступите дорогу» обязывает уступить дорогу транспорту, движущемуся по пересекаемой дороге.",
+    "uz": "«Yo'l bering» belgisi kesishayotgan yo'ldagi transportga yo'l berishni majbur qiladi."
+   }
+  },
+  {
+   "id": 10,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Что обозначают знаки в форме треугольника с красной каймой (вершиной вверх)?",
+    "uz": "Uchi yuqoriga qaragan, qizil hoshiyali uchburchak shaklidagi belgilar nimani bildiradi?"
+   },
+   "options": {
+    "ru": [
+     "Запрещают движение",
+     "Предупреждают об опасном участке дороги.",
+     "Указывают направление движения"
+    ],
+    "uz": [
+     "Harakatlanishni taqiqlaydi",
+     "Yo'lning xavfli qismi haqida ogohlantiradi.",
+     "Harakat yo'nalishini ko'rsatadi"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Это предупреждающие знаки: они заранее сообщают об опасности (поворот, спуск, пешеходный переход и т. д.), чтобы водитель мог снизить скорость.",
+    "uz": "Bu ogohlantiruvchi belgilar: ular xavf haqida (burilish, qiyalik, piyodalar o'tish joyi va h.k.) oldindan xabar beradi, haydovchi tezlikni pasaytira oladi."
+   }
+  },
+  {
+   "id": 11,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Что означают круглые знаки с красной каймой?",
+    "uz": "Qizil hoshiyali dumaloq belgilar nimani anglatadi?"
+   },
+   "options": {
+    "ru": [
+     "Предписывают движение в указанном направлении",
+     "Вводят или отменяют ограничения (запреты).",
+     "Информируют об услугах на дороге"
+    ],
+    "uz": [
+     "Ko'rsatilgan yo'nalishda harakatlanishni buyuradi",
+     "Cheklov yoki taqiqlarni joriy qiladi yoki bekor qiladi.",
+     "Yo'ldagi xizmatlar haqida xabar beradi"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Круглые знаки с красной каймой — запрещающие: они вводят или отменяют определённые ограничения.",
+    "uz": "Qizil hoshiyali dumaloq belgilar — taqiqlovchi belgilar: ular ma'lum cheklovlarni joriy etadi yoki bekor qiladi."
+   }
+  },
+  {
+   "id": 12,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Что означают круглые знаки на синем фоне?",
+    "uz": "Ko'k fonli dumaloq belgilar nimani anglatadi?"
+   },
+   "options": {
+    "ru": [
+     "Предписывают определённое направление или режим движения.",
+     "Запрещают движение",
+     "Предупреждают об опасности"
+    ],
+    "uz": [
+     "Harakatning ma'lum yo'nalishi yoki tartibini buyuradi.",
+     "Harakatlanishni taqiqlaydi",
+     "Xavf haqida ogohlantiradi"
+    ]
+   },
+   "answer": 0,
+   "explanation": {
+    "ru": "Круглые знаки на синем фоне — предписывающие: они обязывают двигаться в указанном направлении или соблюдать указанный режим.",
+    "uz": "Ko'k fondagi dumaloq belgilar — buyuruvchi belgilar: ko'rsatilgan yo'nalishda harakatlanishni yoki ko'rsatilgan tartibga rioya qilishni majbur qiladi."
+   }
+  },
+  {
+   "id": 13,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Разрешается ли обгон на пешеходном переходе?",
+    "uz": "Piyodalar o'tish joyida quvib o'tishga ruxsat etiladimi?"
+   },
+   "options": {
+    "ru": [
+     "Разрешается, если пешеходов нет",
+     "Запрещается.",
+     "Разрешается только вне населённого пункта"
+    ],
+    "uz": [
+     "Piyodalar bo'lmasa ruxsat etiladi",
+     "Taqiqlanadi.",
+     "Faqat aholi punktidan tashqarida ruxsat etiladi"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Обгон на пешеходных переходах запрещён: идущее впереди транспортное средство может закрывать от вас пешеходов.",
+    "uz": "Piyodalar o'tish joylarida quvib o'tish taqiqlanadi: oldingi transport vositasi piyodalarni sizdan to'sib qo'yishi mumkin."
+   }
+  },
+  {
+   "id": 14,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Разрешается ли обгон на железнодорожном переезде?",
+    "uz": "Temir yo'l kesishmasida quvib o'tishga ruxsat etiladimi?"
+   },
+   "options": {
+    "ru": [
+     "Разрешается, если поезда не видно",
+     "Запрещается.",
+     "Разрешается при свободной встречной полосе"
+    ],
+    "uz": [
+     "Poyezd ko'rinmasa ruxsat etiladi",
+     "Taqiqlanadi.",
+     "Qarama-qarshi yo'l bo'sh bo'lsa ruxsat etiladi"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "На железнодорожных переездах обгон запрещён — это крайне опасное место.",
+    "uz": "Temir yo'l kesishmalarida quvib o'tish taqiqlanadi — bu juda xavfli joy."
+   }
+  },
+  {
+   "id": 15,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Когда водитель должен включить указатель поворота?",
+    "uz": "Haydovchi burilish ko'rsatkichini qachon yoqishi kerak?"
+   },
+   "options": {
+    "ru": [
+     "Одновременно с началом поворота",
+     "Заблаговременно до начала манёвра.",
+     "Только если сзади есть транспорт"
+    ],
+    "uz": [
+     "Burilish boshlanishi bilan bir vaqtda",
+     "Manevr boshlanishidan oldin.",
+     "Faqat orqada transport bo'lsa"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Сигнал нужно подавать заблаговременно, чтобы другие участники движения успели оценить ваши намерения. Он не даёт преимущества — перед манёвром убедитесь в безопасности.",
+    "uz": "Signalni oldindan berish kerak, shunda boshqa harakat ishtirokchilari niyatingizni baholay oladi. U ustunlik bermaydi — manevrdan oldin xavfsizligiga ishonch hosil qiling."
+   }
+  },
+  {
+   "id": 16,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Как должен поступить водитель, приближаясь к нерегулируемому пешеходному переходу, на котором есть пешеходы?",
+    "uz": "Haydovchi piyodalar bor tartibga solinmaydigan piyodalar o'tish joyiga yaqinlashganda qanday harakat qilishi kerak?"
+   },
+   "options": {
+    "ru": [
+     "Подать звуковой сигнал и проехать",
+     "Уступить дорогу пешеходам, при необходимости остановившись.",
+     "Увеличить скорость, чтобы проехать быстрее"
+    ],
+    "uz": [
+     "Ovozli signal berib o'tib ketish",
+     "Zarur bo'lsa to'xtab, piyodalarga yo'l berish.",
+     "Tezroq o'tish uchun tezlikni oshirish"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Водитель обязан уступить дорогу пешеходам, переходящим проезжую часть, и при необходимости остановиться.",
+    "uz": "Haydovchi yo'lni kesib o'tayotgan piyodalarga yo'l berishi, zarur bo'lsa to'xtashi shart."
+   }
+  },
+  {
+   "id": 17,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Что должен сделать водитель при вынужденной остановке на дороге в условиях недостаточной видимости?",
+    "uz": "Ko'rinish yetarli bo'lmaganda yo'lda majburiy to'xtaganda haydovchi nima qilishi kerak?"
+   },
+   "options": {
+    "ru": [
+     "Включить аварийную сигнализацию и выставить знак аварийной остановки.",
+     "Выключить все огни",
+     "Включить только дальний свет"
+    ],
+    "uz": [
+     "Avariya signalizatsiyasini yoqib, avariya to'xtash belgisini qo'yish.",
+     "Barcha chiroqlarni o'chirish",
+     "Faqat uzoqqa yoritadigan chiroqni yoqish"
+    ]
+   },
+   "answer": 0,
+   "explanation": {
+    "ru": "Нужно включить аварийную сигнализацию и выставить знак аварийной остановки на безопасном расстоянии позади автомобиля, чтобы предупредить других водителей.",
+    "uz": "Avariya signalizatsiyasini yoqib, boshqa haydovchilarni ogohlantirish uchun avtomobil orqasida xavfsiz masofada avariya to'xtash belgisini qo'yish kerak."
+   }
+  },
+  {
+   "id": 18,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Как остановить сильное артериальное кровотечение из раны на конечности?",
+    "uz": "Oyoq-qo'ldagi kuchli arterial qon ketishini qanday to'xtatish kerak?"
+   },
+   "options": {
+    "ru": [
+     "Промыть рану водой и ждать врача",
+     "Наложить жгут выше раны.",
+     "Наложить жгут ниже раны"
+    ],
+    "uz": [
+     "Yarani suv bilan yuvib, shifokorni kutish",
+     "Yaradan yuqoriroqqa jgut qo'yish.",
+     "Yaradan pastroqqa jgut qo'yish"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "При сильном артериальном кровотечении жгут накладывают выше раны, отмечают время наложения и вызывают скорую помощь.",
+    "uz": "Kuchli arterial qon ketishida jgut yaradan yuqoriroqqa qo'yiladi, qo'yilgan vaqt belgilanadi va tez yordam chaqiriladi."
+   }
+  },
+  {
+   "id": 19,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Как следует уложить пострадавшего, который без сознания, но дышит?",
+    "uz": "Hushsiz, ammo nafas olayotgan jabrlanuvchini qanday yotqizish kerak?"
+   },
+   "options": {
+    "ru": [
+     "На спину, запрокинув голову",
+     "В устойчивое боковое положение.",
+     "В положение сидя"
+    ],
+    "uz": [
+     "Chalqancha, boshini orqaga tashlab",
+     "Turg'un yon holatga.",
+     "O'tirgan holatda"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Устойчивое боковое положение не даёт языку и рвотным массам перекрыть дыхательные пути.",
+    "uz": "Turg'un yon holat tilning va qusuq massasining nafas yo'llarini yopib qo'yishiga yo'l qo'ymaydi."
+   }
+  },
+  {
+   "id": 20,
+   "ticket": 1,
+   "image": null,
+   "q": {
+    "ru": "Разрешается ли водителю во время движения пользоваться телефоном, удерживая его в руке?",
+    "uz": "Haydovchiga harakatlanayotganda telefonni qo'lida ushlab foydalanishga ruxsat etiladimi?"
+   },
+   "options": {
+    "ru": [
+     "Разрешается, если разговор короткий",
+     "Запрещается.",
+     "Разрешается только на прямом участке"
+    ],
+    "uz": [
+     "Suhbat qisqa bo'lsa ruxsat etiladi",
+     "Taqiqlanadi.",
+     "Faqat to'g'ri yo'lda ruxsat etiladi"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Телефон в руке отвлекает внимание и мешает управлению автомобилем.",
+    "uz": "Qo'ldagi telefon e'tiborni chalg'itadi va avtomobilni boshqarishga xalaqit beradi."
+   }
+  },
+  {
+   "id": 21,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Чьим указаниям должен следовать водитель, если сигналы регулировщика противоречат сигналам светофора или знакам приоритета?",
+    "uz": "Tartibga soluvchining signallari svetofor signallari yoki ustuvorlik belgilariga zid kelsa, haydovchi kimning ko'rsatmasiga amal qilishi kerak?"
+   },
+   "options": {
+    "ru": [
+     "Сигналам светофора",
+     "Знакам приоритета",
+     "Сигналам регулировщика."
+    ],
+    "uz": [
+     "Svetofor signallariga",
+     "Ustuvorlik belgilariga",
+     "Tartibga soluvchining signallariga."
+    ]
+   },
+   "answer": 2,
+   "explanation": {
+    "ru": "Сигналы регулировщика имеют приоритет над сигналами светофора и знаками приоритета.",
+    "uz": "Tartibga soluvchining signallari svetofor signallari va ustuvorlik belgilaridan ustun turadi."
+   }
+  },
+  {
+   "id": 22,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Что должен сделать водитель при встречном разъезде, если дальний свет может ослепить встречного водителя?",
+    "uz": "Qarshidan kelayotgan haydovchining ko'zini uzoqqa yoritadigan chiroq qamashtirishi mumkin bo'lsa, haydovchi nima qilishi kerak?"
+   },
+   "options": {
+    "ru": [
+     "Оставить дальний свет",
+     "Переключить на ближний свет.",
+     "Выключить все фары"
+    ],
+    "uz": [
+     "Uzoqqa yoritadigan chiroqni qoldirish",
+     "Yaqinga yoritadigan chiroqqa o'tkazish.",
+     "Barcha faralarni o'chirish"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Дальний свет нужно переключать на ближний, чтобы не ослеплять встречных водителей.",
+    "uz": "Qarshidan kelayotgan haydovchilarning ko'zini qamashtirmaslik uchun uzoqqa yoritadigan chiroqni yaqinga yoritadigan chiroqqa almashtirish kerak."
+   }
+  },
+  {
+   "id": 23,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Что означает сплошная линия разметки, разделяющая встречные потоки?",
+    "uz": "Qarama-qarshi oqimlarni ajratuvchi yaxlit chiziq nimani anglatadi?"
+   },
+   "options": {
+    "ru": [
+     "Её можно пересекать при обгоне",
+     "Пересекать её запрещено.",
+     "Она лишь рекомендует держаться правее"
+    ],
+    "uz": [
+     "Uni quvib o'tishda kesib o'tish mumkin",
+     "Uni kesib o'tish taqiqlanadi.",
+     "U faqat o'ngroqda yurishni tavsiya qiladi"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Сплошную линию, разделяющую встречные потоки, пересекать запрещено.",
+    "uz": "Qarama-qarshi oqimlarni ajratuvchi yaxlit chiziqni kesib o'tish taqiqlanadi."
+   }
+  },
+  {
+   "id": 24,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Разрешается ли остановка на пешеходном переходе?",
+    "uz": "Piyodalar o'tish joyida to'xtashga ruxsat etiladimi?"
+   },
+   "options": {
+    "ru": [
+     "Разрешается, если нет пешеходов",
+     "Запрещается.",
+     "Разрешается не более одной минуты"
+    ],
+    "uz": [
+     "Piyodalar bo'lmasa ruxsat etiladi",
+     "Taqiqlanadi.",
+     "Bir daqiqadan oshmasa ruxsat etiladi"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Остановка и стоянка на пешеходном переходе запрещены: автомобиль мешает пешеходам и ограничивает обзор.",
+    "uz": "Piyodalar o'tish joyida to'xtash va to'xtab turish taqiqlanadi: avtomobil piyodalarga xalaqit beradi va ko'rinishni cheklaydi."
+   }
+  },
+  {
+   "id": 25,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Что должен сделать водитель перед обгоном?",
+    "uz": "Quvib o'tishdan oldin haydovchi nima qilishi kerak?"
+   },
+   "options": {
+    "ru": [
+     "Убедиться, что встречная полоса свободна на достаточном расстоянии и обгон безопасен.",
+     "Подать звуковой сигнал и начать обгон",
+     "Увеличить скорость и обгонять сразу"
+    ],
+    "uz": [
+     "Qarama-qarshi yo'l yetarli masofada bo'sh ekaniga va quvib o'tish xavfsiz ekaniga ishonch hosil qilish.",
+     "Ovozli signal berib, quvib o'tishni boshlash",
+     "Tezlikni oshirib, darhol quvib o'tish"
+    ]
+   },
+   "answer": 0,
+   "explanation": {
+    "ru": "Перед обгоном нужно убедиться, что встречная полоса свободна на достаточном расстоянии и что манёвр не создаст опасности для других участников движения.",
+    "uz": "Quvib o'tishdan oldin qarama-qarshi yo'l yetarli masofada bo'sh ekaniga va manevr boshqalar uchun xavf tug'dirmasligiga ishonch hosil qilish kerak."
+   }
+  },
+  {
+   "id": 26,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Кому нужно уступить дорогу на нерегулируемом перекрёстке равнозначных дорог?",
+    "uz": "Teng ahamiyatli yo'llarning tartibga solinmaydigan kesishmasida kimga yo'l berish kerak?"
+   },
+   "options": {
+    "ru": [
+     "Транспортному средству, приближающемуся справа.",
+     "Транспортному средству, приближающемуся слева",
+     "Тому, кто едет быстрее"
+    ],
+    "uz": [
+     "O'ng tomondan yaqinlashayotgan transport vositasiga.",
+     "Chap tomondan yaqinlashayotgan transport vositasiga",
+     "Tezroq ketayotganga"
+    ]
+   },
+   "answer": 0,
+   "explanation": {
+    "ru": "На перекрёстке равнозначных дорог действует правило «помеха справа»: уступите транспортному средству, приближающемуся справа.",
+    "uz": "Teng ahamiyatli yo'llar kesishmasida «o'ngdan kelganga yo'l ber» qoidasi amal qiladi: o'ng tomondan yaqinlashayotgan transport vositasiga yo'l bering."
+   }
+  },
+  {
+   "id": 27,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Что означает знак в виде жёлтого ромба с белой каймой?",
+    "uz": "Oq hoshiyali sariq romb shaklidagi belgi nimani anglatadi?"
+   },
+   "options": {
+    "ru": [
+     "Главная дорога.",
+     "Конец главной дороги",
+     "Въезд запрещён"
+    ],
+    "uz": [
+     "Asosiy yo'l.",
+     "Asosiy yo'l tugashi",
+     "Kirish taqiqlanadi"
+    ]
+   },
+   "answer": 0,
+   "explanation": {
+    "ru": "Знак «Главная дорога» даёт преимущество при проезде перекрёстков перед транспортом на второстепенных дорогах.",
+    "uz": "«Asosiy yo'l» belgisi kesishmalardan o'tishda ikkinchi darajali yo'llardagi transportga nisbatan ustunlik beradi."
+   }
+  },
+  {
+   "id": 28,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Какую дистанцию должен соблюдать водитель до впереди идущего транспортного средства?",
+    "uz": "Haydovchi oldinda ketayotgan transport vositasigacha qanday masofani saqlashi kerak?"
+   },
+   "options": {
+    "ru": [
+     "Минимальную, чтобы не пускать других в свою полосу",
+     "Достаточную, чтобы избежать столкновения при резком торможении впереди идущего.",
+     "Одинаковую при любой скорости"
+    ],
+    "uz": [
+     "Boshqalarni o'z yo'lagiga kiritmaslik uchun eng kichik masofani",
+     "Oldindagi transport keskin tormozlaganda to'qnashuvdan saqlanishga yetarli masofani.",
+     "Har qanday tezlikda bir xil masofani"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Дистанция должна быть такой, чтобы вы успели остановиться, если впереди идущий водитель резко затормозит. Чем выше скорость, тем она больше.",
+    "uz": "Masofa oldingi haydovchi keskin tormozlasa, to'xtashga ulgurishingiz uchun yetarli bo'lishi kerak. Tezlik qancha yuqori bo'lsa, masofa shuncha katta bo'lishi lozim."
+   }
+  },
+  {
+   "id": 29,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Чем должен руководствоваться водитель при выборе скорости движения?",
+    "uz": "Haydovchi tezlikni tanlashda nimaga amal qilishi kerak?"
+   },
+   "options": {
+    "ru": [
+     "Только установленным ограничением скорости",
+     "Ограничением скорости, дорожными условиями, видимостью и состоянием автомобиля.",
+     "Скоростью потока и желанием быстрее приехать"
+    ],
+    "uz": [
+     "Faqat belgilangan tezlik cheklovigagina",
+     "Tezlik cheklovi, yo'l sharoiti, ko'rinish va avtomobil holatiga.",
+     "Oqim tezligiga va tezroq yetib borish istagiga"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Скорость должна быть безопасной: нужно учитывать ограничение, дорожные и метеорологические условия, видимость и состояние автомобиля.",
+    "uz": "Tezlik xavfsiz bo'lishi kerak: cheklovni, yo'l va ob-havo sharoitini, ko'rinishni va avtomobil holatini hisobga olish zarur."
+   }
+  },
+  {
+   "id": 30,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Как следует перевозить детей в легковом автомобиле?",
+    "uz": "Yengil avtomobilda bolalarni qanday tashish kerak?"
+   },
+   "options": {
+    "ru": [
+     "На руках у пассажира",
+     "С использованием детского удерживающего устройства, соответствующего росту и весу ребёнка.",
+     "На заднем сиденье без пристёгивания"
+    ],
+    "uz": [
+     "Yo'lovchining qo'lida",
+     "Bolaning bo'yi va vazniga mos bolalar o'rindig'i (ushlab turuvchi qurilma) yordamida.",
+     "Orqa o'rindiqda, hech narsa bilan bog'lamasdan"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Ребёнок должен перевозиться в детском удерживающем устройстве, подходящем по росту и весу: руки взрослого не удержат его при ДТП.",
+    "uz": "Bola bo'yi va vazniga mos bolalar o'rindig'ida tashilishi kerak: katta kishining qo'llari YTHda uni ushlab turolmaydi."
+   }
+  },
+  {
+   "id": 31,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Разрешается ли движение задним ходом на перекрёстке?",
+    "uz": "Kesishmada orqaga harakatlanishga ruxsat etiladimi?"
+   },
+   "options": {
+    "ru": [
+     "Разрешается, если нет транспорта",
+     "Запрещается.",
+     "Разрешается только на нерегулируемом перекрёстке"
+    ],
+    "uz": [
+     "Transport bo'lmasa ruxsat etiladi",
+     "Taqiqlanadi.",
+     "Faqat tartibga solinmaydigan kesishmada ruxsat etiladi"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Движение задним ходом на перекрёстках запрещено: водитель не видит всех участников движения.",
+    "uz": "Kesishmalarda orqaga harakatlanish taqiqlanadi: haydovchi barcha harakat ishtirokchilarini ko'ra olmaydi."
+   }
+  },
+  {
+   "id": 32,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Что означает мигающий красный сигнал переездного светофора?",
+    "uz": "Temir yo'l kesishmasi svetoforining yonib-o'chuvchi qizil signali nimani anglatadi?"
+   },
+   "options": {
+    "ru": [
+     "Движение запрещено.",
+     "Можно проезжать, если поезда не видно",
+     "Нужно ускориться, чтобы быстрее проехать"
+    ],
+    "uz": [
+     "Harakatlanish taqiqlanadi.",
+     "Poyezd ko'rinmasa, o'tish mumkin",
+     "Tezroq o'tish uchun tezlashish kerak"
+    ]
+   },
+   "answer": 0,
+   "explanation": {
+    "ru": "Мигающий красный сигнал переездного светофора запрещает движение: приближается поезд. Остановитесь, не доезжая до переезда.",
+    "uz": "Temir yo'l svetoforining yonib-o'chuvchi qizil signali harakatlanishni taqiqlaydi: poyezd yaqinlashmoqda. Kesishmaga yetmasdan to'xtang."
+   }
+  },
+  {
+   "id": 33,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Что обязан сделать водитель, причастный к ДТП, в результате которого есть пострадавшие?",
+    "uz": "Jabrlanuvchilar bo'lgan YTHda ishtirok etgan haydovchi nima qilishi shart?"
+   },
+   "options": {
+    "ru": [
+     "Покинуть место и сообщить в полицию позже",
+     "Остановиться, включить аварийную сигнализацию, оказать первую помощь и вызвать скорую помощь.",
+     "Переставить автомобиль и продолжить путь"
+    ],
+    "uz": [
+     "Joyni tark etib, keyinroq politsiyaga xabar berish",
+     "To'xtab, avariya signalizatsiyasini yoqish, birinchi yordam ko'rsatish va tez yordam chaqirish.",
+     "Avtomobilni boshqa joyga qo'yib, yo'lni davom ettirish"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Нужно немедленно остановиться, включить аварийную сигнализацию, выставить знак аварийной остановки, оказать первую помощь и вызвать скорую помощь и полицию. Покидать место ДТП нельзя.",
+    "uz": "Zudlik bilan to'xtab, avariya signalizatsiyasini yoqish, avariya to'xtash belgisini qo'yish, birinchi yordam ko'rsatish, tez yordam va politsiyani chaqirish kerak. YTH joyini tark etish mumkin emas."
+   }
+  },
+  {
+   "id": 34,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Разрешается ли эксплуатация транспортного средства с неисправной тормозной системой?",
+    "uz": "Tormoz tizimi nosoz transport vositasidan foydalanishga ruxsat etiladimi?"
+   },
+   "options": {
+    "ru": [
+     "Разрешается на небольшие расстояния",
+     "Запрещается.",
+     "Разрешается только днём"
+    ],
+    "uz": [
+     "Qisqa masofalarga ruxsat etiladi",
+     "Taqiqlanadi.",
+     "Faqat kunduzi ruxsat etiladi"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Эксплуатация транспортного средства с неисправными тормозами запрещена: это прямая угроза безопасности.",
+    "uz": "Tormozi nosoz transport vositasidan foydalanish taqiqlanadi: bu xavfsizlikka bevosita tahdid."
+   }
+  },
+  {
+   "id": 35,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Перед пешеходным переходом остановилось транспортное средство, пропуская пешеходов. Как нужно поступить?",
+    "uz": "Piyodalar o'tish joyi oldida transport vositasi piyodalarni o'tkazish uchun to'xtadi. Qanday harakat qilish kerak?"
+   },
+   "options": {
+    "ru": [
+     "Объехать его и проехать переход",
+     "Не объезжать, а остановиться и убедиться в отсутствии пешеходов.",
+     "Подать звуковой сигнал и объехать его"
+    ],
+    "uz": [
+     "Uni aylanib o'tib, o'tish joyidan o'tish",
+     "Aylanib o'tmasdan, to'xtab, piyodalar yo'qligiga ishonch hosil qilish.",
+     "Ovozli signal berib, uni aylanib o'tish"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Объезжать остановившееся перед переходом транспортное средство нельзя: оно может закрывать от вас пешехода.",
+    "uz": "O'tish joyi oldida to'xtagan transport vositasini aylanib o'tish mumkin emas: u piyodani sizdan to'sib qo'yishi mumkin."
+   }
+  },
+  {
+   "id": 36,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Как должен поступить водитель при сильной усталости или сонливости?",
+    "uz": "Haydovchi kuchli charchaganda yoki uyqusirayotganda qanday harakat qilishi kerak?"
+   },
+   "options": {
+    "ru": [
+     "Включить громкую музыку и продолжить движение",
+     "Остановиться и отдохнуть.",
+     "Увеличить скорость, чтобы быстрее добраться"
+    ],
+    "uz": [
+     "Baland musiqa qo'yib, yo'lni davom ettirish",
+     "To'xtab, dam olish.",
+     "Tezroq yetib borish uchun tezlikni oshirish"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Усталость и сонливость замедляют реакцию. Нужно остановиться в безопасном месте и отдохнуть.",
+    "uz": "Charchoq va uyqusirash reaksiyani sekinlashtiradi. Xavfsiz joyda to'xtab, dam olish kerak."
+   }
+  },
+  {
+   "id": 37,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Как должен поступить водитель при приближении транспортного средства с включённым синим проблесковым маячком и специальным звуковым сигналом?",
+    "uz": "Ko'k miltillovchi chiroq va maxsus ovozli signal yoqilgan transport vositasi yaqinlashganda haydovchi qanday harakat qilishi kerak?"
+   },
+   "options": {
+    "ru": [
+     "Продолжить движение в прежнем режиме",
+     "Уступить дорогу, прижавшись вправо и при необходимости остановившись.",
+     "Увеличить скорость и уйти вперёд"
+    ],
+    "uz": [
+     "Avvalgi tartibda harakatni davom ettirish",
+     "O'ngga olib, zarur bo'lsa to'xtab, yo'l berish.",
+     "Tezlikni oshirib, oldinga ketish"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Нужно уступить дорогу: прижаться к правому краю и при необходимости остановиться, не создавая помех.",
+    "uz": "Yo'l berish kerak: o'ng chetga olib, zarur bo'lsa xalaqit bermasdan to'xtash lozim."
+   }
+  },
+  {
+   "id": 38,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Как следует поступить водителю при выезде на дорогу с прилегающей территории (двора)?",
+    "uz": "Haydovchi qo'shni hududdan (hovlidan) yo'lga chiqayotganda qanday harakat qilishi kerak?"
+   },
+   "options": {
+    "ru": [
+     "Выезжать, так как транспорт на дороге должен уступить",
+     "Уступить дорогу транспортным средствам и пешеходам, движущимся по дороге.",
+     "Подать звуковой сигнал и выезжать"
+    ],
+    "uz": [
+     "Chiqish, chunki yo'ldagi transport yo'l berishi kerak",
+     "Yo'ldan harakatlanayotgan transport vositalari va piyodalarga yo'l berish.",
+     "Ovozli signal berib, chiqish"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "Выезжающий с прилегающей территории обязан уступить дорогу всем, кто движется по дороге, включая пешеходов.",
+    "uz": "Qo'shni hududdan chiqayotgan haydovchi yo'ldan harakatlanayotgan hamma, jumladan piyodalarga ham yo'l berishi shart."
+   }
+  },
+  {
+   "id": 39,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Как нужно изменить стиль вождения в дождь или на скользкой дороге?",
+    "uz": "Yomg'irda yoki sirpanchiq yo'lda haydash uslubini qanday o'zgartirish kerak?"
+   },
+   "options": {
+    "ru": [
+     "Снизить скорость и увеличить дистанцию.",
+     "Сохранить скорость, но чаще тормозить",
+     "Уменьшить дистанцию, чтобы лучше видеть впереди"
+    ],
+    "uz": [
+     "Tezlikni pasaytirib, masofani oshirish.",
+     "Tezlikni saqlab, tez-tez tormozlash",
+     "Oldingini yaxshiroq ko'rish uchun masofani kamaytirish"
+    ]
+   },
+   "answer": 0,
+   "explanation": {
+    "ru": "На мокрой и скользкой дороге тормозной путь увеличивается, поэтому нужно снизить скорость, держать бо́льшую дистанцию и избегать резких манёвров.",
+    "uz": "Ho'l va sirpanchiq yo'lda tormoz yo'li uzayadi, shuning uchun tezlikni pasaytirish, masofani katta saqlash va keskin manevrlardan qochish kerak."
+   }
+  },
+  {
+   "id": 40,
+   "ticket": 2,
+   "image": null,
+   "q": {
+    "ru": "Какой свет фар должен быть включён при движении в тоннеле?",
+    "uz": "Tunnelda harakatlanganda qanday faralar yoqilgan bo'lishi kerak?"
+   },
+   "options": {
+    "ru": [
+     "Габаритные огни",
+     "Ближний свет фар.",
+     "Огни не нужны, если в тоннеле светло"
+    ],
+    "uz": [
+     "Gabarit chiroqlari",
+     "Yaqinga yoritadigan faralar.",
+     "Tunnel yorug' bo'lsa, chiroqlar kerak emas"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "ru": "В тоннеле включается ближний свет, чтобы вас хорошо видели другие участники движения.",
+    "uz": "Tunnelda boshqa harakat ishtirokchilari sizni yaxshi ko'rishi uchun yaqinga yoritadigan faralar yoqiladi."
+   }
+  }
+ ]
+}
